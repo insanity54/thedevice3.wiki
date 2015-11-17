@@ -8,6 +8,7 @@ This config file defines the available hardware and how to access them.
 
 ```
 {
+    "services": { "redis", "fileserver" },
     "hardware": {
         "button": { "name": "Red Button", "pin": 13 },
         "button": { "name": "Green Button", "pin": 15 },
