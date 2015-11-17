@@ -8,12 +8,27 @@ This config file defines the services that this device will provide, as well as 
 
 ```
 {
-    "services": { "redis", "fileserver" },
-    "hardware": {
-        "button": { "name": "Red Button", "pin": 13 },
-        "button": { "name": "Green Button", "pin": 15 },
-        "soundcard": { "name": "PA Speaker", "dev": "default" }
-        "neopixel": { "name": "Neopixel LED Strip", "pin": 12 }
+  "services": {
+    "redis",
+    "app": { "masterPassword": "rosebud" }
+  },
+  "hardware": {
+    "button": {
+      "name": "Red Button",
+      "pin": 13
+    },
+    "button": {
+      "name": "Green Button",
+      "pin": 15
+    },
+    "soundcard": {
+      "name": "PA Speaker",
+      "dev": "default"
+    },
+    "neopixel": {
+      "name": "Neopixel LED Strip",
+      "pin": 12
     }
+  }
 }
 ```
