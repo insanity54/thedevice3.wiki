@@ -1,4 +1,4 @@
-config.json is a configuration file in the root of your device folder which uses standard JSON formatting. One config.json file is required per each device.
+config.json is a configuration file in the root of your device folder which uses standard JSON formatting. One config.json file is required per each Device.
 
 #### Example config.json
 
