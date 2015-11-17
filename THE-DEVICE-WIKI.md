@@ -1,3 +1,3 @@
 ## Pages
 
-<config.json>
+[config.json]
