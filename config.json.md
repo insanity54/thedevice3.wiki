@@ -1,0 +1,18 @@
+config.json is a configuration file in the root of your device folder which uses standard JSON formatting. One config.json file is required per each hardware device.
+
+#### Example config.json
+
+In this example, our device hardware is a raspberry pi with two attached pushbuttons, a soundcard, and a neopixel strip.
+
+This config file defines the available hardware and how to access them.
+
+```
+{
+    "hardware": {
+        "button": { "name": "Red Button", "pin": 13 },
+        "button": { "name": "Green Button", "pin": 15 },
+        "soundcard": { "name": "PA Speaker", "dev": "default" }
+        "neopixel": { "name": "Neopixel LED Strip", "pin": 12 }
+    }
+}
+```
